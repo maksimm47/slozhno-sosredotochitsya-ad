@@ -25,8 +25,6 @@
   width: 25px;
 }
 
-
-
 .decorated-zone::after {
   content: "";
   position: absolute;
@@ -187,4 +185,22 @@
 
 .main__section .main__section-gallery {
   margin-bottom: 40px;
+}
+
+/* footer */
+
+.footer {
+  height: 100vh;
+  min-height: 668px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer__title {
+  font-weight: bold;
+  line-height: 83%;
+  color: var(--title-decor);
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  text-shadow: 2px 2px var(--accent-color);
 }
