@@ -41,7 +41,6 @@
 /* HEADER */
 
 .header {
-  font-family: 'IBM Plex mono', 'sans-serif';
   font-weight: bold;
   height: 100vh;
   min-height: 668px;
@@ -119,4 +118,73 @@
 
 .header__theme-menu-button_active {
   border-color: var(--accent-color);
-} 
+}
+
+/* main */
+
+.main {
+  margin-top: 40px;
+  padding: 0 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.main__section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.main__section-title {
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 23.4px;
+  color: var(--accent-color);
+}
+
+.main__section-name {
+  margin-bottom: 10px;
+  font-size: 18px;
+  line-height: 23.4px;
+  font-weight: bold;
+}
+
+.title-decor {
+  color: var(--bg-color);
+  background-color: var(--accent-color);
+}
+
+.main__section-text {
+  font-size: 18px;
+  font-weight: normal;
+  line-height: 23.4px;
+  color: var(--text-color);
+}
+
+.main__section-name_type_normal {
+  font-weight: normal;
+}
+
+.main__text-link {
+  text-decoration: none;
+  text-shadow: 2px 1px var(--accent-color);
+}
+
+.main__card-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.main__card-gallery .main__section-name {
+  margin-bottom: 0;
+}
+
+.main__card-image {
+  width: 100%;
+}
+
+.main__section .main__section-gallery {
+  margin-bottom: 40px;
+}
