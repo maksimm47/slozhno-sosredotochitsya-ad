@@ -4,10 +4,13 @@
 */
 
 :root {
-  --dark-image: url('/images/cover-image-dark.png');
+  --bg-image: url('/images/cover-image-dark.png');
   --bg-color: #000028;
   --title-decor: #DB00FF;
   --accent-color: #ff0070;
   --text-color: #F1B2CE;
   --button-color: #ff0070;
+  --decoration-color: #ff0070;
+  --main-h1-color: #ff0070;
+  --hover-button-color: rgba(255, 0, 112, 0.4);
 }
